@@ -11,15 +11,15 @@ technologies: [Teardown, Fluid machinery analysis]
 
 ### Breakdown video
 <div class="video">
-  <video controls preload="metadata" src="{{ "/assets/videos/3230-breakdown-v1.mp4" | relative_url }}"></video>
+  <video controls preload="metadata" src="{{ "/videos/3230-breakdown-v1.mp4" | relative_url }}"></video>
 </div>
-[Download / open the breakdown video]({{ "/assets/videos/3230-breakdown-v1.mp4" | relative_url }})
+[Download / open the breakdown video]({{ "/videos/3230-breakdown-v1.mp4" | relative_url }})
 
 ### Second video
 <div class="video">
-  <video controls preload="metadata" src="{{ "/assets/videos/3230-video-2.mp4" | relative_url }}"></video>
+  <video controls preload="metadata" src="{{ "/videos/3230-video-2.mp4" | relative_url }}"></video>
 </div>
-[Download / open the second video]({{ "/assets/videos/3230-video-2.mp4" | relative_url }})
+[Download / open the second video]({{ "/videos/3230-video-2.mp4" | relative_url }})
 
 ## What we did
 
